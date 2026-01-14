@@ -17,7 +17,7 @@ const Hero = () => {
           <div className="text-left space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl font-bold text-white tracking-tight leading-tight">
-                Areebah Sajjad <span className="text-blue-500">Khattak</span>
+                Areebah Sajjad  <span className="text-blue-500">Khattak</span>
               </h1>
               <div className="space-y-2">
                 <h2 className="text-2xl md:text-3xl font-semibold text-gray-200">
